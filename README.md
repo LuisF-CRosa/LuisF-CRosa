@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/profile.svg" alt="Luís Rosa — animated GitHub profile built from orange contribution squares: pixel portrait, name lighting up square by square, about, featured project, roles and contact" width="100%" />
+  <img src="assets/profile.svg?v=30553ac" alt="Luís Rosa — animated GitHub profile built from orange contribution squares: pixel portrait, name lighting up square by square, about, featured project, roles and contact" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" alt="Luís Rosa animated GitHub statistics: contributions, commits, pull requests, languages, monthly chart and streak heatmap" width="100%" />
+  <img src="assets/stats.svg?v=8d114e3" alt="Luís Rosa animated GitHub statistics: contributions, commits, pull requests, languages, monthly chart and streak heatmap" width="100%" />
 </p>
 
 <p align="center">
