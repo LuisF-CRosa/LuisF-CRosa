@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile.svg?v=2" alt="Luís Rosa — animated GitHub profile built from orange contribution squares: pixel portrait, name lighting up square by square, about, featured project, roles and contact" width="100%" />
+  <img src="assets/profile.svg?v=3" alt="Luís Rosa — animated GitHub profile built from orange contribution squares: pixel portrait, name lighting up square by square, about, featured project, roles and contact" width="100%" />
 </p>
 
 <p align="center">
